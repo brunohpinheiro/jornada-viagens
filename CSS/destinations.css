@@ -10,17 +10,6 @@
   background-size: cover;
 }
 
-.destination-items .item h4 {
-  font-weight: var(--title-weight);
-  font-size: 28px;
-  margin: 24px 0;
-}
-
-.destination-items .item p {
-  font-weight: var(--text-weight);
-  font-size: 20px;
-}
-
 .destination-items .item footer {
   text-align: center;
   margin: 24px 0 40px;
