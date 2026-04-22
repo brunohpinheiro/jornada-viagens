@@ -42,17 +42,17 @@
 }
 
 .offers-cards .card.san-andreas {
-  background: url(/IMG/bg-card-sanandreas.png) no-repeat;
+  background: url(../IMG/bg-card-sanandreas.png) no-repeat;
   background-size: cover;
 }
 
 .offers-cards .card.paraiba {
-  background: url(/IMG/bg-card-paraiba.png) no-repeat;
+  background: url(../IMG/bg-card-paraiba.png) no-repeat;
   background-size: cover;
 }
 
 .offers-cards .card.manaus {
-  background: url(/IMG/bg-card-manaus.png) no-repeat;
+  background: url(../IMG/bg-card-manaus.png) no-repeat;
   background-size: cover;
 }
 

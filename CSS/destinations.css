@@ -1,12 +1,12 @@
 .destination-items .tokyo .img-item {
   height: 360px;
-  background: url(/IMG/Tokyo-mobile.jpg) no-repeat;
+  background: url(../IMG/Tokyo-mobile.jpg) no-repeat;
   background-size: cover;
 }
 
 .destination-items .osaka .img-item {
   height: 360px;
-  background: url(/IMG/Osaka-mobile.jpg) no-repeat;
+  background: url(../IMG/Osaka-mobile.jpg) no-repeat;
   background-size: cover;
 }
 
@@ -22,13 +22,13 @@
 @media screen and (min-width: 768px) {
   .destination-items .tokyo .img-item {
     height: 452px;
-    background: url(/IMG/Tokyo-tablet-desktop.jpg) no-repeat;
+    background: url(../IMG/Tokyo-tablet-desktop.jpg) no-repeat;
     background-size: cover;
   }
 
   .destination-items .osaka .img-item {
     height: 452px;
-    background: url(/IMG/Osaka-tablet-desktop.jpg) no-repeat;
+    background: url(../IMG/Osaka-tablet-desktop.jpg) no-repeat;
     background-size: cover;
   }
   .destination-items .item footer {
