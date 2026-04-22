@@ -67,6 +67,17 @@ body {
   margin: 16px auto 32px;
 }
 
+.content-title{
+  font-weight: var(--title-weight);
+  font-size: 28px;
+  margin: 24px 0;
+}
+
+.content-text {
+  font-weight: var(--text-weight);
+  font-size: 20px;
+}
+
 section {
   width: 312px;
   margin: 0 auto 88px;

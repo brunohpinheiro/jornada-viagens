@@ -1,0 +1,78 @@
+.image-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  height: 460px;
+  margin-top: 24px;
+  width: 100%;
+}
+
+.first {
+  background: url(/IMG/bag-mobile.png) no-repeat;
+  background-size: cover;
+}
+
+.second {
+  background: url(/IMG/passport-mobile.png) no-repeat;
+  background-size: cover;
+}
+
+.third {
+  background: url(/IMG/people-mobile.png) no-repeat;
+  background-size: cover;
+}
+
+.colspan-2 {
+  grid-column: span 2;
+}
+
+@media screen and (min-width: 768px) {
+  .first {
+    background: url(/IMG/bag-tablet.png) no-repeat;
+  }
+
+  .second {
+    background: url(/IMG/passport-tablet.png) no-repeat;
+  }
+
+  .third {
+    background: url(/IMG/people-tablet.png) no-repeat;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .content-container {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .image-gallery {
+    width: 790px;
+    margin-top: 0;
+  }
+
+  .text-content {
+    width: 360px;
+  }
+
+  h3.content-title {
+    margin: 0 0 24px;
+    width: 285px;
+  }
+
+  p.content-text {
+    width: 361px;
+  }
+
+  .first {
+    background: url(/IMG/bag-desktop.png) no-repeat;
+  }
+
+  .second {
+    background: url(/IMG/passport-desktop.png) no-repeat;
+  }
+
+  .third {
+    background: url(/IMG/people-desktop.png) no-repeat;
+  }
+}
