@@ -29,14 +29,17 @@
 @media screen and (min-width: 768px) {
   .first {
     background: url(../IMG/bag-tablet.png) no-repeat;
+    background-size: cover;
   }
 
   .second {
     background: url(../IMG/passport-tablet.png) no-repeat;
+    background-size: cover;
   }
 
   .third {
     background: url(../IMG/people-tablet.png) no-repeat;
+    background-size: cover;
   }
 }
 
@@ -66,13 +69,16 @@
 
   .first {
     background: url(../IMG/bag-desktop.png) no-repeat;
+    background-size: cover;
   }
 
   .second {
     background: url(../IMG/passport-desktop.png) no-repeat;
+    background-size: cover;
   }
 
   .third {
     background: url(../IMG/people-desktop.png) no-repeat;
+    background-size: cover;
   }
 }
